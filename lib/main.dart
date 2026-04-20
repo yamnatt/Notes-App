@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 void main(){
-  runApp()
+  runApp(NotesApp());
 }
 
 class NotesApp extends StatelessWidget {
